@@ -27,16 +27,3 @@ We suggest running this project on VSCode using the [Dev Containers extension](h
     - [ ] 2027 field layout, stones, ramparts, Grail, and attack elements
 - [ ] Reference documents
 
-## Guidelines
-- [ ] Every team must fork this repository.
-- [ ] All team members must be listed as contributors to the corresponding fork.
-- [ ] All team members must contribute to the corresponding fork.
-
-</br>
-
----
-
-<h1 style="text-align:center">
-&#128063; Let's code/design/build some squirrels! &#128063;
-<h1>
-Project documentation: see [docs/overview.md](docs/overview.md)
